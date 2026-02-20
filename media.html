@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FTC Team 27406 – Videos and media." />
+  <title>Media | FTC Team 27406</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner container">
+      <a href="index.html" class="nav-logo">FTC 27406</a>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="competitions.html">Competitions</a></li>
+          <li><a href="live.html">Live</a></li>
+          <li><a href="outreach.html">Outreach</a></li>
+          <li><a href="robots.html">Robots</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="media-hero">
+      <div class="container">
+        <h1>Media</h1>
+        <p>Videos and team media</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Video</h2>
+        <div class="youtube-embed-wrapper card" style="max-width: 800px; margin-bottom: 2rem;">
+          <div id="featured-youtube-placeholder" class="youtube-placeholder">
+            <p class="youtube-placeholder-text">Set VIDEO_ID in js/youtube.js for featured video.</p>
+          </div>
+          <iframe id="featured-youtube-iframe" class="youtube-iframe" title="Featured video" style="display: none;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
+        <h2 class="section-title">Video Feed</h2>
+        <div id="video-feed" class="video-grid">
+          <a href="#" class="video-card" style="color: inherit;">
+            <div class="video-card-thumb">
+              <img src="https://placehold.co/400x225/1C7AB1/fff?text=Video+1" alt="" />
+            </div>
+            <div class="video-card-body">
+              <h3>Competition Highlights 2025</h3>
+              <p>Regional event recap</p>
+            </div>
+          </a>
+          <a href="#" class="video-card" style="color: inherit;">
+            <div class="video-card-thumb">
+              <img src="https://placehold.co/400x225/2498DC/fff?text=Video+2" alt="" />
+            </div>
+            <div class="video-card-body">
+              <h3>Robot Reveal</h3>
+              <p>Season robot showcase</p>
+            </div>
+          </a>
+          <a href="#" class="video-card" style="color: inherit;">
+            <div class="video-card-thumb">
+              <img src="https://placehold.co/400x225/FF8300/fff?text=Video+3" alt="" />
+            </div>
+            <div class="video-card-body">
+              <h3>Outreach Event</h3>
+              <p>STEM night at local school</p>
+            </div>
+          </a>
+        </div>
+        <p class="text-center mt-2" style="color: var(--text-muted);">Auto-pull more videos by wiring js/youtube.js to YouTube Data API (channel uploads).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-brand">FTC Team 27406</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="competitions.html">Competitions</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/youtube.js"></script>
+</body>
+</html>

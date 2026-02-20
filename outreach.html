@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FTC Team 27406 – Outreach events and community." />
+  <title>Outreach | FTC Team 27406</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner container">
+      <a href="index.html" class="nav-logo">FTC 27406</a>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="competitions.html">Competitions</a></li>
+          <li><a href="live.html">Live</a></li>
+          <li><a href="outreach.html">Outreach</a></li>
+          <li><a href="robots.html">Robots</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="outreach-hero">
+      <div class="container">
+        <h1>Outreach</h1>
+        <p>Community events and STEM engagement</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="calendar-sync-wrap">
+          <a href="#" id="sync-calendar-link" class="btn btn-primary">Sync Outreach Calendar</a>
+          <p class="mt-1" style="font-size: 0.9rem; color: var(--text-muted);">Subscribe to our calendar for automatic updates.</p>
+        </div>
+
+        <h2 class="section-title">Upcoming Events</h2>
+        <div id="outreach-events" class="outreach-grid">
+          <article class="outreach-card">
+            <h3>STEM Night at Lincoln Elementary</h3>
+            <p class="date-time">March 20, 2025 · 6:00 PM – 8:00 PM</p>
+            <p class="location">Lincoln Elementary, 123 School Rd</p>
+            <p class="description">Demo our robot and run hands-on activities for students and families.</p>
+            <div class="outreach-actions">
+              <a href="#" class="btn btn-primary btn-add-calendar" data-title="STEM Night at Lincoln Elementary" data-dt="2025-03-20T18:00" data-desc="Demo and hands-on activities." data-loc="Lincoln Elementary">Add to Calendar</a>
+            </div>
+          </article>
+          <article class="outreach-card">
+            <h3>Library Robotics Workshop</h3>
+            <p class="date-time">April 5, 2025 · 2:00 PM – 4:00 PM</p>
+            <p class="location">Central Library, 456 Main St</p>
+            <p class="description">Intro to FTC and building simple mechanisms. Open to ages 10+.</p>
+            <div class="outreach-actions">
+              <a href="#" class="btn btn-primary btn-add-calendar" data-title="Library Robotics Workshop" data-dt="2025-04-05T14:00" data-desc="Intro to FTC and building." data-loc="Central Library">Add to Calendar</a>
+            </div>
+          </article>
+        </div>
+        <div class="load-more-wrap">
+          <button type="button" class="btn btn-secondary" id="load-more-outreach">Load More</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-brand">FTC Team 27406</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="competitions.html">Competitions</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/outreach.js"></script>
+</body>
+</html>

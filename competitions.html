@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FTC Team 27406 – Competitions, events, and awards." />
+  <title>Competitions | FTC Team 27406</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner container">
+      <a href="index.html" class="nav-logo">FTC 27406</a>
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="competitions.html">Competitions</a></li>
+          <li><a href="live.html">Live</a></li>
+          <li><a href="outreach.html">Outreach</a></li>
+          <li><a href="robots.html">Robots</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="competitions-hero">
+      <div class="container">
+        <h1>Competitions</h1>
+        <p>Upcoming events and award history</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Upcoming Competitions</h2>
+        <div id="upcoming-competitions" class="competitions-grid">
+          <div class="competition-card">
+            <h3>Regional Championship – Sample</h3>
+            <p class="competition-meta">March 15–16, 2025 · City Convention Center</p>
+            <p class="countdown" data-countdown="2025-03-15T08:00:00">--</p>
+            <p class="competition-meta">Event level: Regional</p>
+          </div>
+        </div>
+        <p id="competitions-loading" class="text-center" style="display: none;">Loading events…</p>
+        <p id="competitions-error" class="text-center" style="display: none; color: var(--bright-orange);">Unable to load events. Check js/api.js and FIRST API configuration.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Awards</h2>
+        <div class="filter-bar" id="award-filters">
+          <button type="button" class="active" data-season="all">All Seasons</button>
+          <button type="button" data-season="2024">2024</button>
+          <button type="button" data-season="2023">2023</button>
+          <button type="button" data-season="2022">2022</button>
+        </div>
+        <div id="awards-container" class="awards-grid">
+          <div class="award-card" data-season="2024">
+            <div class="award-name">Inspire Award</div>
+            <div class="award-event">State Championship · 2024</div>
+          </div>
+          <div class="award-card" data-season="2024">
+            <div class="award-name">Connect Award</div>
+            <div class="award-event">Regional · 2024</div>
+          </div>
+          <div class="award-card" data-season="2023">
+            <div class="award-name">Think Award</div>
+            <div class="award-event">Regional · 2023</div>
+          </div>
+          <div class="award-card" data-season="2023">
+            <div class="award-name">Design Award</div>
+            <div class="award-event">State · 2023</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="footer-brand">FTC Team 27406</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="competitions.html">Competitions</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/api.js"></script>
+  <script>
+    (function () {
+      var filters = document.getElementById('award-filters');
+      var cards = document.querySelectorAll('#awards-container .award-card');
+      if (filters) {
+        filters.addEventListener('click', function (e) {
+          var btn = e.target.closest('button[data-season]');
+          if (!btn) return;
+          filters.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var season = btn.getAttribute('data-season');
+          cards.forEach(function (card) {
+            var show = season === 'all' || card.getAttribute('data-season') === season;
+            card.style.display = show ? '' : 'none';
+          });
+        });
+      }
+      document.querySelectorAll('[data-countdown]').forEach(function (el) {
+        var end = new Date(el.getAttribute('data-countdown')).getTime();
+        function update() {
+          var now = Date.now();
+          if (now >= end) { el.textContent = 'Event started'; return; }
+          var d = Math.floor((end - now) / 86400000);
+          var h = Math.floor(((end - now) % 86400000) / 3600000);
+          el.textContent = d + 'd ' + h + 'h';
+        }
+        update();
+        setInterval(update, 60000);
+      });
+    })();
+  </script>
+</body>
+</html>
