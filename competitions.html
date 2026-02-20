@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="FTC Team 27406 – Competitions, events, and awards." />
-  <title>Competitions | FTC Team 27406</title>
+  <meta name="description" content="Team Impulse – Competitions, events, and awards." />
+  <title>Competitions | Team Impulse</title>
   <link rel="stylesheet" href="css/main.css" />
   <link rel="stylesheet" href="css/pages.css" />
 </head>
@@ -33,20 +33,62 @@
     <section class="competitions-hero">
       <div class="container">
         <h1>Competitions</h1>
-        <p>Upcoming events and award history</p>
+        <p>Competition history and awards</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <h2 class="section-title">Upcoming Competitions</h2>
+        <h2 class="section-title">2025 DECODE Season</h2>
         <div id="upcoming-competitions" class="competitions-grid">
           <div class="competition-card">
-            <h3>Regional Championship – Sample</h3>
-            <p class="competition-meta">March 15–16, 2025 · City Convention Center</p>
-            <p class="countdown" data-countdown="2025-03-15T08:00:00">--</p>
-            <p class="competition-meta">Event level: Regional</p>
+            <h3>LAFTC Slidell Qualifier</h3>
+            <p class="competition-meta">December 13, 2025 · Slidell, Louisiana</p>
+            <p class="competition-meta"><strong>Final Rank:</strong> 4 of 20</p>
+            <p class="competition-meta"><strong>Awards:</strong> Finalist Alliance - Captain</p>
+            <p class="competition-meta">Qualification: 6 matches | Playoffs: 2-2 record</p>
           </div>
+          <div class="competition-card">
+            <h3>FTCLA Geismar Qualifier</h3>
+            <p class="competition-meta">February 7, 2026 · Geismar, Louisiana</p>
+            <p class="competition-meta"><strong>Final Rank:</strong> 4 of 19</p>
+            <p class="competition-meta"><strong>Awards:</strong> Winning Alliance (1st Selected), Innovate Award</p>
+            <p class="competition-meta">Qualification: 6 matches | Playoffs: 3-1 record</p>
+          </div>
+          <div class="competition-card">
+            <h3>Louisiana Championship</h3>
+            <p class="competition-meta">February 27–28, 2026 · Louisiana</p>
+            <p class="competition-meta"><strong>Status:</strong> Upcoming</p>
+            <p class="competition-meta">Event level: State Championship</p>
+          </div>
+        </div>
+        <h2 class="section-title" style="margin-top: 3rem;">2025 DECODE Season Record</h2>
+        <div class="card" style="text-align: center; padding: 2rem;">
+          <p style="font-size: 1.25rem; margin: 0.5rem 0;"><strong>Overall Record:</strong> 13-7-0</p>
+          <p style="margin: 0.5rem 0;"><strong>Qualification:</strong> 8-4-0 | <strong>Playoffs:</strong> 5-3</p>
+          <p style="margin: 0.5rem 0;"><strong>Total Matches:</strong> 20 matches (12 qualification + 8 playoff)</p>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 3rem;">2024 INTO THE DEEP Season</h2>
+        <div class="competitions-grid">
+          <div class="competition-card">
+            <h3>Walker Qualifier</h3>
+            <p class="competition-meta">January 10–11, 2025 · Louisiana</p>
+            <p class="competition-meta"><strong>Final Rank:</strong> 10 of 16</p>
+            <p class="competition-meta">Event level: Qualifier</p>
+          </div>
+          <div class="competition-card">
+            <h3>New Orleans Qualifier</h3>
+            <p class="competition-meta">January 17–18, 2025 · New Orleans, Louisiana</p>
+            <p class="competition-meta"><strong>Final Rank:</strong> 18 of 21</p>
+            <p class="competition-meta">Event level: Qualifier</p>
+          </div>
+        </div>
+        <h2 class="section-title" style="margin-top: 2rem;">2024 Season Record</h2>
+        <div class="card" style="text-align: center; padding: 2rem;">
+          <p style="font-size: 1.25rem; margin: 0.5rem 0;"><strong>Record:</strong> 4-8-0</p>
+          <p style="margin: 0.5rem 0;"><strong>Wins:</strong> 4 | <strong>Losses:</strong> 8 | <strong>Ties:</strong> 0</p>
+          <p style="margin: 0.5rem 0;"><strong>Total Matches:</strong> 12 qualification matches</p>
         </div>
         <p id="competitions-loading" class="text-center" style="display: none;">Loading events…</p>
         <p id="competitions-error" class="text-center" style="display: none; color: var(--bright-orange);">Unable to load events. Check js/api.js and FIRST API configuration.</p>
@@ -58,26 +100,25 @@
         <h2 class="section-title">Awards</h2>
         <div class="filter-bar" id="award-filters">
           <button type="button" class="active" data-season="all">All Seasons</button>
+          <button type="button" data-season="2025">2025</button>
           <button type="button" data-season="2024">2024</button>
-          <button type="button" data-season="2023">2023</button>
-          <button type="button" data-season="2022">2022</button>
         </div>
         <div id="awards-container" class="awards-grid">
-          <div class="award-card" data-season="2024">
-            <div class="award-name">Inspire Award</div>
-            <div class="award-event">State Championship · 2024</div>
+          <div class="award-card" data-season="2025">
+            <div class="award-name">Finalist Alliance - Captain</div>
+            <div class="award-event">LAFTC Slidell Qualifier · 2025</div>
+          </div>
+          <div class="award-card" data-season="2025">
+            <div class="award-name">Winning Alliance - 1st Team Selected</div>
+            <div class="award-event">FTCLA Geismar Qualifier · 2025</div>
+          </div>
+          <div class="award-card" data-season="2025">
+            <div class="award-name">Innovate Award sponsored by RTX</div>
+            <div class="award-event">FTCLA Geismar Qualifier · 2025</div>
           </div>
           <div class="award-card" data-season="2024">
-            <div class="award-name">Connect Award</div>
-            <div class="award-event">Regional · 2024</div>
-          </div>
-          <div class="award-card" data-season="2023">
-            <div class="award-name">Think Award</div>
-            <div class="award-event">Regional · 2023</div>
-          </div>
-          <div class="award-card" data-season="2023">
-            <div class="award-name">Design Award</div>
-            <div class="award-event">State · 2023</div>
+            <div class="award-name">Dean's List Finalist</div>
+            <div class="award-event">Zakk Jackson · 2024</div>
           </div>
         </div>
       </div>
@@ -86,7 +127,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <span class="footer-brand">FTC Team 27406</span>
+      <span class="footer-brand">Team Impulse · FTC 27406</span>
       <ul class="footer-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="competitions.html">Competitions</a></li>
